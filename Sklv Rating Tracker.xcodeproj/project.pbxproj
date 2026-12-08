@@ -1,0 +1,829 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		F50055A730C0998D00671D61 /* SklvKit in Frameworks */ = {isa = PBXBuildFile; productRef = F50055A630C0998D00671D61 /* SklvKit */; };
+		F506417D30C167D90078A218 /* PRIVACY.md in Resources */ = {isa = PBXBuildFile; fileRef = F506417530C167D90078A218 /* PRIVACY.md */; };
+		F51491F830B4967F00B7AEF9 /* SklvFileIO in Frameworks */ = {isa = PBXBuildFile; productRef = F51491F730B4967F00B7AEF9 /* SklvFileIO */; };
+		F5195F2730C069EA0045B6C2 /* SklvStorage in Frameworks */ = {isa = PBXBuildFile; productRef = F5195F2630C069EA0045B6C2 /* SklvStorage */; };
+		F5397B553089579500E8EE5C /* SklvParameter in Frameworks */ = {isa = PBXBuildFile; productRef = F5397B543089579500E8EE5C /* SklvParameter */; };
+		F58F05FF30C1874E001613EF /* SUPPORT.md in Resources */ = {isa = PBXBuildFile; fileRef = F506417730C167D90078A218 /* SUPPORT.md */; };
+		F5CA939430C1CCC4000997E2 /* README.md in Resources */ = {isa = PBXBuildFile; fileRef = F5CA939230C1CC91000997E2 /* README.md */; };
+		F5FC89C030AE07E1007955EE /* SklvObserver in Frameworks */ = {isa = PBXBuildFile; productRef = F5FC89BF30AE07E1007955EE /* SklvObserver */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		F5A9C6FC3089553800B5B95C /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = F5A9C6DD3089553800B5B95C /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = F5A9C6E43089553800B5B95C;
+			remoteInfo = "Sklv Rating Tracker";
+		};
+		F5A9C7063089553800B5B95C /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = F5A9C6DD3089553800B5B95C /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = F5A9C6E43089553800B5B95C;
+			remoteInfo = "Sklv Rating Tracker";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		F506417530C167D90078A218 /* PRIVACY.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = PRIVACY.md; sourceTree = "<group>"; };
+		F506417730C167D90078A218 /* SUPPORT.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = SUPPORT.md; sourceTree = "<group>"; };
+		F5A9C6E53089553800B5B95C /* Sklv Rating Tracker.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Sklv Rating Tracker.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		F5A9C6FB3089553800B5B95C /* Sklv Rating TrackerTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Sklv Rating TrackerTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		F5A9C7053089553800B5B95C /* Sklv Rating TrackerUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Sklv Rating TrackerUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		F5CA939230C1CC91000997E2 /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		F5A9C70D3089553800B5B95C /* Exceptions for "Sklv Rating Tracker" folder in "Sklv Rating Tracker" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+				Tests/UI/SklvRatingTrackerUITests.swift,
+				Tests/UI/SklvRatingTrackerUITestsLaunchTests.swift,
+				Tests/Unit/SklvRatingTrackerTests.swift,
+			);
+			target = F5A9C6E43089553800B5B95C /* Sklv Rating Tracker */;
+		};
+		F5A9C71C3089557500B5B95C /* Exceptions for "Sklv Rating Tracker" folder in "Sklv Rating TrackerUITests" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Tests/UI/SklvRatingTrackerUITests.swift,
+				Tests/UI/SklvRatingTrackerUITestsLaunchTests.swift,
+			);
+			target = F5A9C7043089553800B5B95C /* Sklv Rating TrackerUITests */;
+		};
+		F5A9C71D3089557B00B5B95C /* Exceptions for "Sklv Rating Tracker" folder in "Sklv Rating TrackerTests" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Tests/Unit/SklvRatingTrackerTests.swift,
+			);
+			target = F5A9C6FA3089553800B5B95C /* Sklv Rating TrackerTests */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		F5A9C6E73089553800B5B95C /* Sklv Rating Tracker */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				F5A9C70D3089553800B5B95C /* Exceptions for "Sklv Rating Tracker" folder in "Sklv Rating Tracker" target */,
+				F5A9C71D3089557B00B5B95C /* Exceptions for "Sklv Rating Tracker" folder in "Sklv Rating TrackerTests" target */,
+				F5A9C71C3089557500B5B95C /* Exceptions for "Sklv Rating Tracker" folder in "Sklv Rating TrackerUITests" target */,
+			);
+			path = "Sklv Rating Tracker";
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		F5A9C6E23089553800B5B95C /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F5397B553089579500E8EE5C /* SklvParameter in Frameworks */,
+				F50055A730C0998D00671D61 /* SklvKit in Frameworks */,
+				F5FC89C030AE07E1007955EE /* SklvObserver in Frameworks */,
+				F5195F2730C069EA0045B6C2 /* SklvStorage in Frameworks */,
+				F51491F830B4967F00B7AEF9 /* SklvFileIO in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F5A9C6F83089553800B5B95C /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F5A9C7023089553800B5B95C /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		F5397B5A308957DB00E8EE5C /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		F5A9C6DC3089553800B5B95C = {
+			isa = PBXGroup;
+			children = (
+				F5A9C6E73089553800B5B95C /* Sklv Rating Tracker */,
+				F5397B5A308957DB00E8EE5C /* Frameworks */,
+				F5A9C6E63089553800B5B95C /* Products */,
+				F506417530C167D90078A218 /* PRIVACY.md */,
+				F506417730C167D90078A218 /* SUPPORT.md */,
+				F5CA939230C1CC91000997E2 /* README.md */,
+			);
+			sourceTree = "<group>";
+		};
+		F5A9C6E63089553800B5B95C /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				F5A9C6E53089553800B5B95C /* Sklv Rating Tracker.app */,
+				F5A9C6FB3089553800B5B95C /* Sklv Rating TrackerTests.xctest */,
+				F5A9C7053089553800B5B95C /* Sklv Rating TrackerUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		F5A9C6E43089553800B5B95C /* Sklv Rating Tracker */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F5A9C70E3089553800B5B95C /* Build configuration list for PBXNativeTarget "Sklv Rating Tracker" */;
+			buildPhases = (
+				F5A9C6E13089553800B5B95C /* Sources */,
+				F5A9C6E23089553800B5B95C /* Frameworks */,
+				F5A9C6E33089553800B5B95C /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				F5A9C6E73089553800B5B95C /* Sklv Rating Tracker */,
+			);
+			name = "Sklv Rating Tracker";
+			packageProductDependencies = (
+				F5397B543089579500E8EE5C /* SklvParameter */,
+				F5FC89BF30AE07E1007955EE /* SklvObserver */,
+				F51491F730B4967F00B7AEF9 /* SklvFileIO */,
+				F5195F2630C069EA0045B6C2 /* SklvStorage */,
+				F50055A630C0998D00671D61 /* SklvKit */,
+			);
+			productName = "Sklv Rating Tracker";
+			productReference = F5A9C6E53089553800B5B95C /* Sklv Rating Tracker.app */;
+			productType = "com.apple.product-type.application";
+		};
+		F5A9C6FA3089553800B5B95C /* Sklv Rating TrackerTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F5A9C7133089553800B5B95C /* Build configuration list for PBXNativeTarget "Sklv Rating TrackerTests" */;
+			buildPhases = (
+				F5A9C6F73089553800B5B95C /* Sources */,
+				F5A9C6F83089553800B5B95C /* Frameworks */,
+				F5A9C6F93089553800B5B95C /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				F5A9C6FD3089553800B5B95C /* PBXTargetDependency */,
+			);
+			name = "Sklv Rating TrackerTests";
+			packageProductDependencies = (
+			);
+			productName = "Sklv Rating TrackerTests";
+			productReference = F5A9C6FB3089553800B5B95C /* Sklv Rating TrackerTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		F5A9C7043089553800B5B95C /* Sklv Rating TrackerUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F5A9C7163089553800B5B95C /* Build configuration list for PBXNativeTarget "Sklv Rating TrackerUITests" */;
+			buildPhases = (
+				F5A9C7013089553800B5B95C /* Sources */,
+				F5A9C7023089553800B5B95C /* Frameworks */,
+				F5A9C7033089553800B5B95C /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				F5A9C7073089553800B5B95C /* PBXTargetDependency */,
+			);
+			name = "Sklv Rating TrackerUITests";
+			packageProductDependencies = (
+			);
+			productName = "Sklv Rating TrackerUITests";
+			productReference = F5A9C7053089553800B5B95C /* Sklv Rating TrackerUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		F5A9C6DD3089553800B5B95C /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2660;
+				LastUpgradeCheck = 2660;
+				TargetAttributes = {
+					F5A9C6E43089553800B5B95C = {
+						CreatedOnToolsVersion = 26.6;
+					};
+					F5A9C6FA3089553800B5B95C = {
+						CreatedOnToolsVersion = 26.6;
+						TestTargetID = F5A9C6E43089553800B5B95C;
+					};
+					F5A9C7043089553800B5B95C = {
+						CreatedOnToolsVersion = 26.6;
+						TestTargetID = F5A9C6E43089553800B5B95C;
+					};
+				};
+			};
+			buildConfigurationList = F5A9C6E03089553800B5B95C /* Build configuration list for PBXProject "Sklv Rating Tracker" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+				ar,
+				"zh-Hans",
+				"zh-Hant",
+				"zh-HK",
+				fr,
+				de,
+				it,
+				ja,
+				"pt-BR",
+				"pt-PT",
+				ru,
+				es,
+				"es-419",
+				el,
+				kk,
+				ko,
+				tr,
+				vi,
+				th,
+				id,
+				hi,
+				bn,
+				bg,
+				ca,
+				hr,
+				cs,
+				da,
+				nl,
+				"en-AU",
+				"en-IN",
+				"en-GB",
+				fi,
+				"fr-CA",
+				gu,
+				hu,
+				kn,
+				lt,
+				ms,
+				ml,
+				mr,
+				nb,
+				or,
+				pl,
+				pa,
+				ro,
+				sk,
+				sl,
+				"es-US",
+				sv,
+				ta,
+				te,
+				ur,
+				be,
+				az,
+				hy,
+				ka,
+				ky,
+				lv,
+				tg,
+				uz,
+				et,
+			);
+			mainGroup = F5A9C6DC3089553800B5B95C;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				F5397B533089579500E8EE5C /* XCRemoteSwiftPackageReference "SklvParameter" */,
+				F5FC89BE30AE07E1007955EE /* XCRemoteSwiftPackageReference "SklvObserver" */,
+				F51491F630B4967F00B7AEF9 /* XCRemoteSwiftPackageReference "SklvFileIO" */,
+				F5195F2530C069EA0045B6C2 /* XCRemoteSwiftPackageReference "SklvStorage" */,
+				F50055A530C0998D00671D61 /* XCRemoteSwiftPackageReference "SklvKit" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = F5A9C6E63089553800B5B95C /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				F5A9C6E43089553800B5B95C /* Sklv Rating Tracker */,
+				F5A9C6FA3089553800B5B95C /* Sklv Rating TrackerTests */,
+				F5A9C7043089553800B5B95C /* Sklv Rating TrackerUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		F5A9C6E33089553800B5B95C /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F5CA939430C1CCC4000997E2 /* README.md in Resources */,
+				F58F05FF30C1874E001613EF /* SUPPORT.md in Resources */,
+				F506417D30C167D90078A218 /* PRIVACY.md in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F5A9C6F93089553800B5B95C /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F5A9C7033089553800B5B95C /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		F5A9C6E13089553800B5B95C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F5A9C6F73089553800B5B95C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F5A9C7013089553800B5B95C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		F5A9C6FD3089553800B5B95C /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = F5A9C6E43089553800B5B95C /* Sklv Rating Tracker */;
+			targetProxy = F5A9C6FC3089553800B5B95C /* PBXContainerItemProxy */;
+		};
+		F5A9C7073089553800B5B95C /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = F5A9C6E43089553800B5B95C /* Sklv Rating Tracker */;
+			targetProxy = F5A9C7063089553800B5B95C /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		F5A9C70F3089553800B5B95C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "Sklv Rating Tracker/Sklv Rating Tracker.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 592;
+				DEVELOPMENT_TEAM = P934RXJ57H;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_INCOMING_NETWORK_CONNECTIONS = NO;
+				ENABLE_OUTGOING_NETWORK_CONNECTIONS = NO;
+				ENABLE_RESOURCE_ACCESS_AUDIO_INPUT = NO;
+				ENABLE_RESOURCE_ACCESS_BLUETOOTH = NO;
+				ENABLE_RESOURCE_ACCESS_CALENDARS = NO;
+				ENABLE_RESOURCE_ACCESS_CAMERA = NO;
+				ENABLE_RESOURCE_ACCESS_CONTACTS = NO;
+				ENABLE_RESOURCE_ACCESS_LOCATION = NO;
+				ENABLE_RESOURCE_ACCESS_PRINTING = NO;
+				ENABLE_RESOURCE_ACCESS_USB = NO;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Sklv Rating Tracker/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = SklvRate;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.lifestyle";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.4;
+				PRODUCT_BUNDLE_IDENTIFIER = sklv.andrew.app3;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = YES;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		F5A9C7103089553800B5B95C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "Sklv Rating Tracker/Sklv Rating Tracker.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 592;
+				DEVELOPMENT_TEAM = P934RXJ57H;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_INCOMING_NETWORK_CONNECTIONS = NO;
+				ENABLE_OUTGOING_NETWORK_CONNECTIONS = NO;
+				ENABLE_RESOURCE_ACCESS_AUDIO_INPUT = NO;
+				ENABLE_RESOURCE_ACCESS_BLUETOOTH = NO;
+				ENABLE_RESOURCE_ACCESS_CALENDARS = NO;
+				ENABLE_RESOURCE_ACCESS_CAMERA = NO;
+				ENABLE_RESOURCE_ACCESS_CONTACTS = NO;
+				ENABLE_RESOURCE_ACCESS_LOCATION = NO;
+				ENABLE_RESOURCE_ACCESS_PRINTING = NO;
+				ENABLE_RESOURCE_ACCESS_USB = NO;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Sklv Rating Tracker/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = SklvRate;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.lifestyle";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.4;
+				PRODUCT_BUNDLE_IDENTIFIER = sklv.andrew.app3;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = YES;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		F5A9C7113089553800B5B95C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = P934RXJ57H;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		F5A9C7123089553800B5B95C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = P934RXJ57H;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		F5A9C7143089553800B5B95C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = P934RXJ57H;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "sklv.andrew.Sklv-Rating-TrackerTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Sklv Rating Tracker.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Sklv Rating Tracker";
+			};
+			name = Debug;
+		};
+		F5A9C7153089553800B5B95C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = P934RXJ57H;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "sklv.andrew.Sklv-Rating-TrackerTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Sklv Rating Tracker.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Sklv Rating Tracker";
+			};
+			name = Release;
+		};
+		F5A9C7173089553800B5B95C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = P934RXJ57H;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "sklv.andrew.Sklv-Rating-TrackerUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = "Sklv Rating Tracker";
+			};
+			name = Debug;
+		};
+		F5A9C7183089553800B5B95C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = P934RXJ57H;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "sklv.andrew.Sklv-Rating-TrackerUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = "Sklv Rating Tracker";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		F5A9C6E03089553800B5B95C /* Build configuration list for PBXProject "Sklv Rating Tracker" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F5A9C7113089553800B5B95C /* Debug */,
+				F5A9C7123089553800B5B95C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F5A9C70E3089553800B5B95C /* Build configuration list for PBXNativeTarget "Sklv Rating Tracker" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F5A9C70F3089553800B5B95C /* Debug */,
+				F5A9C7103089553800B5B95C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F5A9C7133089553800B5B95C /* Build configuration list for PBXNativeTarget "Sklv Rating TrackerTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F5A9C7143089553800B5B95C /* Debug */,
+				F5A9C7153089553800B5B95C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F5A9C7163089553800B5B95C /* Build configuration list for PBXNativeTarget "Sklv Rating TrackerUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F5A9C7173089553800B5B95C /* Debug */,
+				F5A9C7183089553800B5B95C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		F50055A530C0998D00671D61 /* XCRemoteSwiftPackageReference "SklvKit" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/SklvPackages/SklvKit.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 1.0.0;
+			};
+		};
+		F51491F630B4967F00B7AEF9 /* XCRemoteSwiftPackageReference "SklvFileIO" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/SklvPackages/SklvFileIO.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 1.0.0;
+			};
+		};
+		F5195F2530C069EA0045B6C2 /* XCRemoteSwiftPackageReference "SklvStorage" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/SklvPackages/SklvStorage";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 1.0.0;
+			};
+		};
+		F5397B533089579500E8EE5C /* XCRemoteSwiftPackageReference "SklvParameter" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/SklvPackages/SklvParameter";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 1.0.0;
+			};
+		};
+		F5FC89BE30AE07E1007955EE /* XCRemoteSwiftPackageReference "SklvObserver" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/SklvPackages/SklvObserver";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 1.0.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		F50055A630C0998D00671D61 /* SklvKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = F50055A530C0998D00671D61 /* XCRemoteSwiftPackageReference "SklvKit" */;
+			productName = SklvKit;
+		};
+		F51491F730B4967F00B7AEF9 /* SklvFileIO */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = F51491F630B4967F00B7AEF9 /* XCRemoteSwiftPackageReference "SklvFileIO" */;
+			productName = SklvFileIO;
+		};
+		F5195F2630C069EA0045B6C2 /* SklvStorage */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = F5195F2530C069EA0045B6C2 /* XCRemoteSwiftPackageReference "SklvStorage" */;
+			productName = SklvStorage;
+		};
+		F5397B543089579500E8EE5C /* SklvParameter */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = F5397B533089579500E8EE5C /* XCRemoteSwiftPackageReference "SklvParameter" */;
+			productName = SklvParameter;
+		};
+		F5FC89BF30AE07E1007955EE /* SklvObserver */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = F5FC89BE30AE07E1007955EE /* XCRemoteSwiftPackageReference "SklvObserver" */;
+			productName = SklvObserver;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = F5A9C6DD3089553800B5B95C /* Project object */;
+}

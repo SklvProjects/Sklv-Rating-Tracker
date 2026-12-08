@@ -1,0 +1,51 @@
+{
+  "originHash" : "34535211e461bc498d0556ad9ffb78dc19154157da84f134f3e0b166af33ed0a",
+  "pins" : [
+    {
+      "identity" : "sklvfileio",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/SklvPackages/SklvFileIO.git",
+      "state" : {
+        "revision" : "0ac4d2503107b04ee04544e10383758d56e9ca76",
+        "version" : "1.0.0"
+      }
+    },
+    {
+      "identity" : "sklvkit",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/SklvPackages/SklvKit.git",
+      "state" : {
+        "revision" : "e282e126b88ffa80682aebbac1cc4fb08c1e0dc0",
+        "version" : "1.0.0"
+      }
+    },
+    {
+      "identity" : "sklvobserver",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/SklvPackages/SklvObserver",
+      "state" : {
+        "revision" : "90b3eee808590ff5c817b818df26108b8a2e82d2",
+        "version" : "1.0.0"
+      }
+    },
+    {
+      "identity" : "sklvparameter",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/SklvPackages/SklvParameter",
+      "state" : {
+        "revision" : "894eef11a4a38d12039e2ffebe39515cf595bda6",
+        "version" : "1.0.0"
+      }
+    },
+    {
+      "identity" : "sklvstorage",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/SklvPackages/SklvStorage",
+      "state" : {
+        "revision" : "8d300db7d9b869cfc5c99ca4d269d787e1d1eb2a",
+        "version" : "1.0.0"
+      }
+    }
+  ],
+  "version" : 3
+}
